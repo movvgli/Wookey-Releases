@@ -1,6 +1,6 @@
 # Install Wookey
 
-Wookey supports macOS 14 or later on Apple silicon and Intel Macs. Download the notarized DMG from the [latest stable release](https://github.com/movvgli/Wookey/releases/latest), open it, and drag Wookey to **Applications**. [GitHub Releases](https://github.com/movvgli/Wookey/releases) also lists preview builds. A preview may have unsigned or unnotarized components that macOS blocks.
+Wookey supports macOS 14 or later on Apple silicon and Intel Macs. Download the notarized DMG from the [latest stable release](https://github.com/movvgli/Wookey-Releases/releases/latest), open it, and drag Wookey to **Applications**. [GitHub Releases](https://github.com/movvgli/Wookey-Releases/releases) also lists preview builds. A preview may have unsigned or unnotarized components that macOS blocks.
 
 ## First steps
 
