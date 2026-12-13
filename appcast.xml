@@ -1,0 +1,66 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Wikey</title>
+        <item>
+            <title>1.2.74</title>
+            <pubDate>Sat, 12 Dec 2026 22:39:54 +0000</pubDate>
+            <link>https://github.com/movvgli/Wookey</link>
+            <sparkle:version>1002074</sparkle:version>
+            <sparkle:shortVersionString>1.2.74</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/movvgli/Wookey/update-feed/Wookey-1.2.74.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/movvgli/Wookey/releases/download/v1.2.74/Wookey-1.2.74.dmg" length="17970040" type="application/octet-stream" sparkle:edSignature="K92TY6eLD4cnz9xVkJeN+5eMmbyDlgAgbSa3UQxD4hJEfLIDtBNh1ZTD46fVy214C/0Lo8oEZHW5c69jaLWACA=="/>
+        </item>
+        <item>
+            <title>1.2.73</title>
+            <pubDate>Sat, 12 Dec 2026 22:02:24 +0000</pubDate>
+            <link>https://github.com/movvgli/Wookey</link>
+            <sparkle:version>1002073</sparkle:version>
+            <sparkle:shortVersionString>1.2.73</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/movvgli/Wookey/update-feed/Wookey-1.2.73.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/movvgli/Wookey/releases/download/v1.2.73/Wookey-1.2.73.dmg" length="17972620" type="application/octet-stream" sparkle:edSignature="2aIbOQlhgVff/D3bwpSRHgACpmNgYoEe666k+3Q2ozR6wlvdTf+f6oxa4XS7mRwPHDQ70KWcKeFnitrzNFhEAg=="/>
+        </item>
+        <item>
+            <title>1.2.72</title>
+            <pubDate>Sat, 12 Dec 2026 18:17:38 +0000</pubDate>
+            <link>https://github.com/movvgli/Wookey</link>
+            <sparkle:version>1002072</sparkle:version>
+            <sparkle:shortVersionString>1.2.72</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/movvgli/Wookey/update-feed/Wookey-1.2.72.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/movvgli/Wookey/releases/download/v1.2.72/Wookey-1.2.72.dmg" length="17911812" type="application/octet-stream" sparkle:edSignature="MF67L/zUmCSmPXu+htwIFDd/8wl64qyXBsueyxEe8TV7vCuCDcTghYMtzjD2CMmnUEDRJNY+/mjyfBnAXdNJAA=="/>
+        </item>
+        <item>
+            <title>1.2.4</title>
+            <pubDate>Fri, 04 Sep 2026 08:30:38 +0000</pubDate>
+            <link>https://github.com/movvgli/Wikey</link>
+            <sparkle:version>1002004</sparkle:version>
+            <sparkle:shortVersionString>1.2.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/movvgli/Wikey/update-feed/Wikey-1.2.4.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/movvgli/Wikey/releases/download/v1.2.4/Wikey-1.2.4.dmg" length="5921030" type="application/octet-stream" sparkle:edSignature="42XQJndhRMMiAsh667Wnh4IVc6gw/gx+eyR5CI4WejsA3mz+zvxHiVhePU3ePxow3Z9ucuMwZCwnSEns0s+NAA=="/>
+        </item>
+        <item>
+            <title>1.2.3</title>
+            <pubDate>Fri, 04 Sep 2026 08:08:27 +0000</pubDate>
+            <link>https://github.com/movvgli/Wikey</link>
+            <sparkle:version>1002003</sparkle:version>
+            <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/movvgli/Wikey/update-feed/Wikey-1.2.3.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/movvgli/Wikey/releases/download/v1.2.3/Wikey-1.2.3.dmg" length="5877739" type="application/octet-stream" sparkle:edSignature="lVDGzppzLe+vqA01+nLW6nu3Rybuz++j5Ae1KiMM4uIpxNMx49iJB5IiVKtKgV8XYzFiJbF136szj77agKCoBg=="/>
+        </item>
+        <item>
+            <title>1.2.2</title>
+            <pubDate>Fri, 04 Sep 2026 07:47:29 +0000</pubDate>
+            <link>https://github.com/movvgli/Wikey</link>
+            <sparkle:version>1002002</sparkle:version>
+            <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/movvgli/Wikey/update-feed/Wikey-1.2.2.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/movvgli/Wikey/releases/download/v1.2.2/Wikey-1.2.2.dmg" length="5776902" type="application/octet-stream" sparkle:edSignature="AFKj1TiA5YNNPhCLLLKCap7RXL9qM0ukC6ylYKslIDuXEdy9KnJFJsd/7tqm9HXJNaRIuNAvdy8q7qPR5ZN4Cg=="/>
+        </item>
+    </channel>
+</rss>
