@@ -3,6 +3,16 @@
     <channel>
         <title>Wikey</title>
         <item>
+            <title>1.2.78</title>
+            <pubDate>Sat, 26 Dec 2026 13:10:23 +0000</pubDate>
+            <link>https://github.com/movvgli/Wookey-Releases</link>
+            <sparkle:version>1002078</sparkle:version>
+            <sparkle:shortVersionString>1.2.78</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/movvgli/Wookey-Releases/update-feed/Wookey-1.2.78.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/movvgli/Wookey-Releases/releases/download/v1.2.78/Wookey-1.2.78.dmg" length="18081983" type="application/octet-stream" sparkle:edSignature="4dA+WZiwC+BlGkOdrTH2Lirm57qd+lnbnTsPEeyPuAEl58CuOkYgA+gmKPWSzE+EldcFy4Ep6VF5TWNR9ja8CA=="/>
+        </item>
+        <item>
             <title>1.2.77</title>
             <pubDate>Sat, 26 Dec 2026 12:20:36 +0000</pubDate>
             <link>https://github.com/movvgli/Wookey-Releases</link>
@@ -21,16 +31,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:releaseNotesLink>https://raw.githubusercontent.com/movvgli/Wookey-Releases/update-feed/Wookey-1.2.76.md</sparkle:releaseNotesLink>
             <enclosure url="https://github.com/movvgli/Wookey-Releases/releases/download/v1.2.76/Wookey-1.2.76.dmg" length="17977826" type="application/octet-stream" sparkle:edSignature="ZaqSHOBLIMoWyRt3EO5AXZmolwNzRxv+SxsEcLoSbwD0O9hgRjx8me/Yj3SM2pp8vyIl6cbPMxIVhtD75EHICA=="/>
-        </item>
-        <item>
-            <title>1.2.75</title>
-            <pubDate>Sun, 13 Dec 2026 11:20:04 +0000</pubDate>
-            <link>https://github.com/movvgli/Wookey-Releases</link>
-            <sparkle:version>1002075</sparkle:version>
-            <sparkle:shortVersionString>1.2.75</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/movvgli/Wookey-Releases/update-feed/Wookey-1.2.75.md</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/movvgli/Wookey-Releases/releases/download/v1.2.75/Wookey-1.2.75.dmg" length="17970091" type="application/octet-stream" sparkle:edSignature="lRvSHAJCIh+2Wg93r0/xr6G5hIFvz7TTwpllCYdh9+byF3/6t65LMmeQjjaKx+D2htH2898/kFPZvoUIgHv8AQ=="/>
         </item>
         <item>
             <title>1.2.4</title>
